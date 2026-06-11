@@ -1,7 +1,7 @@
 import streamlit as st
 from upload import upload_sequence
 from bioinfo import sequence_length, nucleotide_counts
-from gc import calculate_gc
+from gc_content import calculate_gc
 
 st.set_page_config(
     page_title="Bioinformatics Dashboard",
